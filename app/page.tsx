@@ -21,7 +21,7 @@ export default function Home() {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sprout opacity-60 motion-reduce:animate-none" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-sprout" />
                 </span>
-                Available for projects
+                Open to new roles
               </span>
               <span aria-hidden="true">/</span>
               <span>AI Engineer · Harare</span>
@@ -116,7 +116,7 @@ export default function Home() {
       <section className="gutter field-grid border-y border-line">
         <div className="mx-auto grid max-w-6xl gap-10 py-20 md:grid-cols-[0.9fr_1.1fr] md:py-24">
           <Reveal>
-            <p className="label">Currently</p>
+            <p className="label">Latest work</p>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight md:text-4xl">
               {now.role} at {now.org}
             </h2>

@@ -11,7 +11,7 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "sw
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" });
 
 const description =
-  "Kelvin Machaka is an AI engineer in Harare building production AI, full-stack and geospatial products, from satellite crop monitoring to LLM assistants. Available for freelance projects and remote roles.";
+  "Kelvin Machaka is an AI engineer in Harare building production AI, full-stack and geospatial products, from satellite crop monitoring to LLM assistants. Open to new roles, remote or on-site.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

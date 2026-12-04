@@ -6,7 +6,7 @@ export const site = {
   displayUrl: "kelvin-portfolio-lac.vercel.app",
   location: "Harare, Zimbabwe",
   coordinates: "17.83°S · 31.05°E",
-  availability: "Available for freelance projects and remote roles",
+  availability: "Open to new roles, remote or on-site, and to freelance projects",
   email: "machakakelvin903@gmail.com",
   phone: "+263 78 125 5971",
   phoneHref: "tel:+263781255971",
@@ -30,7 +30,7 @@ export const experience: Experience[] = [
   {
     role: "AI Engineer",
     org: "Earthasoft",
-    period: "2026 — present",
+    period: "2026",
     summary:
       "Agritech platform for crop monitoring and agricultural insurance across Zimbabwe and southern Africa.",
     points: [
